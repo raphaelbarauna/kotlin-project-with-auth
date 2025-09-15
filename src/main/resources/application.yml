@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/taskmanager
+    username: postgres
+    password: 0405Seko
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+jwt:
+  secret: 9a4f2c8d3b7a1e6f45c8a0b3f267d8b1d4425345634563635634f6b2e5a8c1d7b4e9f3a6c8d2b5f7e9a4c6b3d8f1e5a2c7b9d4f6e3a8c5b2d7f9e4a1b6c3d8f5e2a7c9b4d1f6e3a8c5b2d7f9e4
+  expiration: 86400000 # 24 hours in milliseconds
+
+server:
+  port: 8080
+
+task:
+  notification:
+    check-interval: 300000 # 5 minutes in milliseconds
+
+logging:
+  level:
+    com.taskmanager: DEBUG
+    org.springframework.security: DEBUG 
